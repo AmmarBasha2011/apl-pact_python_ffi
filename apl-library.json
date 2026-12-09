@@ -1,20 +1,20 @@
 {
-  "name": "pact_python_ffi",
-  "package": "pact-python-ffi",
-  "version": "1.0.0",
-  "title": "مكتبة pact_python_ffi — مكتبة pact_ffi للغة APL للغة APL",
-  "description": "مكتبة pact_ffi للغة APL. كلمات عربية للغة APL تلف حزمة pact_ffi.",
-  "entry": "pact_python_ffi_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pact-python-ffi"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pact_python_ffi"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pact_python_ffi"
+ "name": "pact_python_ffi",
+ "package": "pact-python-ffi",
+ "version": "1.0.0",
+ "title": "مكتبة pact_python_ffi للغة APL",
+ "description": "مكتبة pact_ffi للغة APL. كلمات عربية للغة APL تلف حزمة pact_ffi.",
+ "entry": "pact_python_ffi_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pact-python-ffi"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pact_python_ffi"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pact_python_ffi"
 }
